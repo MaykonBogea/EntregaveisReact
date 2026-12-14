@@ -2,6 +2,8 @@
 
 Portfólio pessoal desenvolvido com React, Vite, Tailwind CSS e React Router. A interface segue uma direção editorial minimalista, com paleta monocromática, tipografia serifada e layout responsivo.
 
+Link: https://entregaveisreact.vercel.app/
+
 ## Tecnologias
 
 - React
